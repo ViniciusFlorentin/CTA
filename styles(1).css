@@ -1,0 +1,142 @@
+/* Configuração geral */
+body {
+    margin: 0;
+    font-family: "Funnel Display", "Helvetica", "Arial", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Seção externa que segura o card */
+.secao-cta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    background: #F4EFFF;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Container principal com o fundo */
+.container-principal {
+    display: flex;
+    width: 1248px;
+    max-width: 100%;
+    height: 392px;
+    padding: 48px;
+    border-radius: 24px;
+    box-sizing: border-box;
+    justify-content: flex-start;
+    align-items: center;
+    background-image: url('imagens/Teste da foto da lua.png');
+    background-color: #0C0B0E;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Caixa que segura os textos e o botão */
+.conteudo-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 48px;
+    max-width: 611px;
+}
+
+/* --- Estilos dos Textos --- */
+h1 {
+    color: #FBF9FF;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 110%;
+    margin: 0;
+}
+
+p {
+    color: #C4C4C4;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 140%;
+    margin: 0;
+}
+
+/* --- Estilos do Botão --- */
+
+/* O "trilho" externo com o efeito de LED */
+.botao-track {
+    display: inline-flex;
+    padding: 4px;
+    border-radius: 10000px;
+    box-shadow: -6px -6px 0px -5px rgba(255, 0, 245, 0.75);
+    animation: rotatingShadow 2s linear infinite;
+}
+
+/* Container do botão (o link <a>) */
+.botao-interno {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    /* Espaço entre a parte do texto e a do ícone */
+    text-decoration: none;
+}
+
+/* A parte do texto do botão */
+.botao-texto {
+    display: flex;
+    align-items: center;
+    height: 48px;
+    padding: 0 24px;
+    border-radius: 100px;
+    background: #8A4BFF;
+    /* A COR ROXA MAIS CLARA */
+    color: #FDFCFF;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 100%;
+    transition: background-color 0.3s ease;
+}
+
+/* O círculo do ícone do botão */
+.botao-icone-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 100px;
+    /* Para fazer um círculo perfeito */
+    background: #8A4BFF;
+    /* A MESMA COR ROXA MAIS CLARA */
+    flex-shrink: 0;
+    transition: background-color 0.3s ease;
+}
+
+/* Efeito hover: escurece um pouco as duas partes ao mesmo tempo */
+.botao-interno:hover .botao-texto,
+.botao-interno:hover .botao-icone-wrapper {
+    background-color: #7B34FF;
+}
+
+@keyframes rotatingShadow {
+    0% {
+        box-shadow: -6px -6px 0px -5px #8A4BFF;
+    }
+
+    25% {
+        box-shadow: 7px -6px 0px -5px #8A4BFF;
+    }
+
+    50% {
+        box-shadow: 7px 6px 0px -5px #8A4BFF;
+    }
+
+    75% {
+        box-shadow: -8px 6px 0px -5px #8A4BFF;
+    }
+
+    100% {
+        box-shadow: -6px -6px 0px -5px #8A4BFF;
+    }
+}
